@@ -1,0 +1,18 @@
+[package]
+name = "file-organizer"
+version = "1.0.0"
+edition = "2021"
+authors = ["You <you@example.com>"]
+description = "Automatically organize files into folders based on their extensions"
+readme = "README.md"
+license = "MIT"
+
+[[bin]]
+name = "file-organizer"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+walkdir = "2"
+anyhow = "1"
+colored = "2"
